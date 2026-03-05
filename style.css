@@ -1,0 +1,26 @@
+body{
+    background-color: black;
+}
+body{
+     color: white;
+}
+#button{
+    color: rgb(68, 4, 71);
+    background-color: beige;
+    border: none;
+    width: 80px;
+}
+#para{
+    text-align: center;
+    width: 800px;
+    padding-left: 300px;
+}
+div{
+    padding-left: 700px;
+}
+.skills{
+    padding-left: 700px;
+}
+h2{
+    padding-left: 700px;   
+}

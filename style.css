@@ -1,13 +1,9 @@
+
 body{
     background-color: black;
-}
-body{
      color: white;
 }
-#button{
-    color: rgb(68, 4, 71);
-    background-color: beige;
-    border: none;
+#buttonone{
     width: 80px;
 }
 #para{
@@ -15,12 +11,25 @@ body{
     width: 800px;
     padding-left: 300px;
 }
-div{
-    padding-left: 700px;
+footer{
+    text-align: center;
 }
-.skills{
-    padding-left: 700px;
+.project{
+    text-align: center;
+    border:2px,solid,white
+}
+.project:hover{
+    transform: scale(1.03);
+    transition: 0.3s;
+}
+section{
+    margin: 40px;
 }
 h2{
-    padding-left: 700px;   
+    text-align: center;
+    padding: 20px;
+}
+#skill{
+    margin-top: 20px;
+    text-align: center;
 }
